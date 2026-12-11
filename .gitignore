@@ -1,0 +1,4 @@
+*.db
+*.bak
+*.restore
+__pycache__/
